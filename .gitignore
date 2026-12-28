@@ -1,0 +1,11 @@
+.env
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.agents/
+.claude/
+.vscode/
+outbox.log
+data/*.~*
